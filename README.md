@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,sklearn,js,ts,react,nextjs,tailwind,nodejs,nestjs,express,postgres,sqlite,supabase,firebase,flutter,threejs,docker,jest,vercel,githubactions,git,linux,ubuntu,bash,figma&perline=13" alt="Python, FastAPI, scikit-learn, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, SQLite, Supabase, Firebase, Flutter, Three.js, Docker, Jest, Vercel, GitHub Actions, Git, Linux, Ubuntu, Bash, Figma" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,flask,sklearn,js,ts,react,nextjs,vite,tailwind,nodejs,nestjs,express,postgres,redis,sqlite,supabase,firebase,flutter,threejs,docker,jest,postman,vercel,githubactions,git,linux,ubuntu,bash,rust,figma&perline=11" alt="Python, FastAPI, Flask, scikit-learn, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, Redis, SQLite, Supabase, Firebase, Flutter, Three.js, Docker, Jest, Postman, Vercel, GitHub Actions, Git, Linux, Ubuntu, Bash, Rust, Figma" />
 </p>
 
 ---
@@ -80,7 +80,12 @@
 ## Currently
 
 - Building data-driven tools with **Python, FastAPI and machine learning** (LightGBM, SHAP), with **Next.js** front ends
-- Deploying on **Docker, Render, Neon and Vercel**, with tests and CI on every push
+- Building **NestJS** backends with JWT auth, real time updates over **WebSockets**, background jobs with **BullMQ and Redis**, and API docs with Swagger
+- Testing APIs end to end with **Postman and Newman**, plus Jest and Vitest
+- Adding AI features behind clean interfaces, tested with local models through **Ollama**
+- Encrypting data in the browser with the **Web Crypto API** (AES GCM, ECDH, PBKDF2)
+- Deploying on **Docker, Render, Neon, Upstash and Vercel**, with tests and CI on every push
+- Learning **Rust and Solana** (Anchor) in a blockchain bootcamp
 - Exploring Big Data, climate and agricultural data, and networking (Cisco)
 - Looking to collaborate on real-world applications
 
