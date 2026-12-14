@@ -6,7 +6,39 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,flask,sklearn,js,ts,react,nextjs,vite,tailwind,nodejs,nestjs,express,postgres,redis,sqlite,supabase,firebase,flutter,threejs,docker,jest,postman,vercel,githubactions,git,linux,ubuntu,bash,rust,figma&perline=11" alt="Python, FastAPI, Flask, scikit-learn, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, Redis, SQLite, Supabase, Firebase, Flutter, Three.js, Docker, Jest, Postman, Vercel, GitHub Actions, Git, Linux, Ubuntu, Bash, Rust, Figma" />
+  <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python" /></a>
+  <a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" title="FastAPI" /></a>
+  <a href="https://flask.palletsprojects.com" title="Flask"><img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask" title="Flask" /></a>
+  <a href="https://scikit-learn.org" title="scikit-learn"><img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="scikit-learn" title="scikit-learn" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>
+  <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" /></a>
+  <a href="https://nextjs.org" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" /></a>
+  <a href="https://vite.dev" title="Vite"><img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite" title="Vite" /></a>
+  <a href="https://tailwindcss.com" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" /></a>
+  <a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" /></a>
+  <br />
+  <a href="https://nestjs.com" title="NestJS"><img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="NestJS" title="NestJS" /></a>
+  <a href="https://expressjs.com" title="Express"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" title="Express" /></a>
+  <a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" /></a>
+  <a href="https://redis.io" title="Redis"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" title="Redis" /></a>
+  <a href="https://sqlite.org" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite" title="SQLite" /></a>
+  <a href="https://supabase.com" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase" title="Supabase" /></a>
+  <a href="https://firebase.google.com" title="Firebase"><img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" title="Firebase" /></a>
+  <a href="https://flutter.dev" title="Flutter"><img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" title="Flutter" /></a>
+  <a href="https://threejs.org" title="Three.js"><img src="https://skillicons.dev/icons?i=threejs" width="48" height="48" alt="Three.js" title="Three.js" /></a>
+  <a href="https://www.docker.com" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker" /></a>
+  <a href="https://jestjs.io" title="Jest"><img src="https://skillicons.dev/icons?i=jest" width="48" height="48" alt="Jest" title="Jest" /></a>
+  <br />
+  <a href="https://www.postman.com" title="Postman"><img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" title="Postman" /></a>
+  <a href="https://vercel.com" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" title="Vercel" /></a>
+  <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" /></a>
+  <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" /></a>
+  <a href="https://www.kernel.org" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" title="Linux" /></a>
+  <a href="https://ubuntu.com" title="Ubuntu"><img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="Ubuntu" title="Ubuntu" /></a>
+  <a href="https://www.gnu.org/software/bash" title="Bash"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" title="Bash" /></a>
+  <a href="https://www.rust-lang.org" title="Rust"><img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" title="Rust" /></a>
+  <a href="https://www.figma.com" title="Figma"><img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" title="Figma" /></a>
 </p>
 
 ---
